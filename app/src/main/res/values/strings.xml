@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Quản lý ghi danh trung tâm tiếng Anh</string>
+
+    <!-- Trang chủ -->
+    <string name="home_title">Quản lý ghi danh trung tâm tiếng Anh</string>
+    <string name="menu_students">Quản lý học sinh</string>
+    <string name="menu_students_desc">Thêm, sửa và xóa học sinh.</string>
+    <string name="menu_subjects">Quản lý khóa học</string>
+    <string name="menu_subjects_desc">Thêm khóa TOEIC, IELTS, VSTEP và các lớp mục tiêu.</string>
+    <string name="menu_teachers">Quản lý giáo viên</string>
+    <string name="menu_teachers_desc">Thêm, sửa và xóa thông tin giáo viên.</string>
+    <string name="menu_enroll">Gán học sinh</string>
+    <string name="menu_enroll_desc">Ghi danh khóa học và chọn lớp mục tiêu cho từng học sinh.</string>
+    <string name="menu_search">Tìm học sinh theo lớp</string>
+    <string name="menu_search_desc">Lọc học sinh theo khóa và lớp mục tiêu, xem giáo viên phụ trách.</string>
+
+    <!-- Học sinh -->
+    <string name="student_form_add">Thêm học sinh</string>
+    <string name="student_form_edit">Sửa học sinh</string>
+    <string name="hint_student_code">Mã học sinh (vd. HS001) — duy nhất</string>
+    <string name="error_student_code_required">Vui lòng nhập mã học sinh</string>
+    <string name="toast_student_code_exists">Mã học sinh đã tồn tại</string>
+    <string name="hint_student_name">Họ và tên</string>
+    <string name="error_student_name_required">Vui lòng nhập tên</string>
+    <string name="toast_student_added">Đã thêm học sinh</string>
+    <string name="toast_student_updated">Đã cập nhật học sinh</string>
+    <string name="action_save">Lưu</string>
+    <string name="action_delete">Xóa</string>
+    <string name="action_cancel">Hủy</string>
+    <string name="confirm_delete_student">Xóa học sinh này?</string>
+    <string name="confirm_delete_subject_title">Xóa khóa học?</string>
+    <string name="confirm_delete_subject_message">Bạn có muốn xóa \"%1$s\"?</string>
+    <string name="subject_delete_blocked_title">Không thể xóa</string>
+    <string name="subject_delete_blocked_message">\"%1$s\" vẫn còn học sinh được gán. Hãy gỡ hết học sinh khỏi khóa này trong Gán học sinh rồi thử xóa lại.</string>
+    <string name="empty_students">Chưa có học sinh.\nChạm nút + để thêm học sinh đầu tiên.</string>
+
+    <!-- Môn học / khóa học -->
+    <string name="subject_form_add">Thêm khóa học</string>
+    <string name="subject_form_edit">Sửa khóa học</string>
+    <string name="toast_subject_added">Đã thêm khóa học</string>
+    <string name="toast_subject_updated">Đã cập nhật khóa học</string>
+    <string name="toast_subject_not_found">Không tải được khóa học</string>
+    <string name="subject_level_remove_blocked_title">Không thể đổi tên lớp</string>
+    <string name="subject_level_remove_blocked_message">Vẫn còn học sinh đang học lớp \"%1$s\" của khóa này. Trong Gán học sinh, hãy đổi hoặc gỡ lớp đó cho mọi người đang dùng, rồi thử lại.</string>
+    <string name="hint_subject_name">Tên khóa học (vd. TOEIC, IELTS)</string>
+    <string name="section_class_list">Danh sách lớp học</string>
+    <string name="hint_single_level_name">Tên lớp (vd. TOEIC 500, IELTS 5.0)</string>
+    <string name="error_subject_name_required">Nhập tên khóa học</string>
+    <string name="error_class_name_required">Vui lòng nhập tên lớp</string>
+    <string name="subject_no_levels">Khoá chưa có lớp nào</string>
+    <string name="action_add_new_level">Thêm lớp học mới</string>
+    <string name="toast_subject_already_exists">Đã có khóa học trùng tên</string>
+    <string name="empty_subjects">Chưa có khóa học.\nChạm nút + để thêm khóa và các lớp.</string>
+    <string name="subject_levels_preview">Các lớp: %1$s</string>
+    <string name="class_teacher_line">Giáo viên: %1$s</string>
+    <string name="teacher_unassigned">Chưa gán giáo viên</string>
+    <string name="cd_edit_class">Sửa lớp học</string>
+    <string name="class_add_title">Thêm lớp học mới</string>
+    <string name="class_edit_title">Sửa lớp học</string>
+    <string name="toast_class_added">Đã thêm lớp học</string>
+    <string name="toast_class_updated">Đã lưu thay đổi</string>
+    <string name="toast_class_name_exists">Lớp này đã có trong khóa học</string>
+
+    <!-- Giáo viên -->
+    <string name="teacher_form_add">Thêm giáo viên</string>
+    <string name="teacher_form_edit">Sửa giáo viên</string>
+    <string name="hint_teacher_code">Mã giáo viên (vd. GV001) — duy nhất</string>
+    <string name="hint_teacher_name">Họ và tên giáo viên</string>
+    <string name="error_teacher_code_required">Vui lòng nhập mã giáo viên</string>
+    <string name="error_teacher_name_required">Vui lòng nhập tên giáo viên</string>
+    <string name="toast_teacher_added">Đã thêm giáo viên</string>
+    <string name="toast_teacher_updated">Đã cập nhật giáo viên</string>
+    <string name="toast_teacher_code_exists">Mã giáo viên đã tồn tại</string>
+    <string name="confirm_delete_teacher_title">Xóa giáo viên?</string>
+    <string name="confirm_delete_teacher_message">Xóa \"%1$s\"? Các lớp đang được gán cho giáo viên này sẽ bỏ trống.</string>
+    <string name="empty_teachers">Chưa có giáo viên.\nChạm nút + để thêm giáo viên đầu tiên.</string>
+    <string name="teacher_spinner_none">— Chưa gán giáo viên —</string>
+    <string name="teacher_row_label">Giáo viên phụ trách</string>
+    <string name="cd_edit_teacher">Sửa giáo viên</string>
+    <string name="cd_delete_teacher">Xóa giáo viên</string>
+    <string name="fab_add_teacher">Thêm giáo viên</string>
+
+    <!-- Ghi danh / tìm kiếm -->
+    <string name="enroll_title">Gán học sinh</string>
+    <string name="enroll_search_hint">Tìm học sinh theo tên hoặc mã</string>
+    <string name="enroll_rank_label">Lớp mục tiêu trong khóa này</string>
+    <string name="enroll_pick_rank">Chọn lớp…</string>
+    <string name="enroll_profile_level_line">Hồ sơ chung: %1$s</string>
+    <string name="enroll_checkbox_cd">Đã ghi danh khóa này</string>
+    <string name="toast_enroll_pick_rank_first">Hãy chọn lớp mục tiêu trước.</string>
+    <string name="toast_enrolled">Đã thêm %1$s vào khóa này</string>
+    <string name="toast_unenrolled">Đã gỡ %1$s khỏi khóa này</string>
+    <string name="enroll_remove_from_class">Xóa khỏi khóa</string>
+    <string name="enroll_remove_from_class_cd">Gỡ học sinh khỏi khóa này</string>
+    <string name="enroll_class_level_hint">Lớp mục tiêu hoặc ghi chú (tùy chọn)</string>
+    <string name="enroll_apply_level">Lưu</string>
+    <string name="toast_class_level_saved">Đã lưu ghi chú lớp cho %1$s</string>
+    <string name="by_subject_rank_line">Lớp: %1$s</string>
+    <string name="search_class_teacher_line">Lớp: %1$s · Giáo viên: %2$s</string>
+    <string name="pick_a_subject">Chọn khóa học</string>
+
+    <!-- Tìm kiếm -->
+    <string name="search_title">Tìm học sinh lớp</string>
+    <string name="search_rank_filter_label">Lọc theo lớp</string>
+    <string name="search_filter_all">Tất cả học sinh của khóa này</string>
+    <string name="search_no_subjects">Hãy thêm khóa học trước, sau đó có thể tìm tại đây.</string>
+    <string name="search_count_all">%1$d học sinh trong %2$s (không lọc lớp)</string>
+    <string name="search_count_match">%1$d học sinh khớp \"%2$s\" trong %3$s</string>
+    <string name="action_search">Tìm</string>
+    <string name="fab_add_student">Thêm học sinh</string>
+    <string name="fab_add_subject">Thêm khóa học</string>
+    <string name="cd_edit_student">Sửa học sinh</string>
+    <string name="cd_delete_student">Xóa học sinh</string>
+    <string name="cd_edit_subject">Sửa khóa học</string>
+    <string name="cd_delete_subject">Xóa khóa học</string>
+
+    <string name="student_card_level">Trình độ: %1$s</string>
+    <string name="student_enrolled_line">Ghi danh: %1$s</string>
+    <string name="student_card_added">Đã thêm: %1$s</string>
+
+    <!-- Đăng nhập -->
+    <string name="login_subtitle">Vui lòng đăng nhập</string>
+    <string name="login_hint_username">Tên đăng nhập</string>
+    <string name="login_hint_password">Mật khẩu</string>
+    <string name="login_error_username_required">Vui lòng nhập tên đăng nhập</string>
+    <string name="login_error_password_required">Vui lòng nhập mật khẩu</string>
+    <string name="login_error_invalid">Sai tên đăng nhập hoặc mật khẩu</string>
+    <string name="login_action">Đăng nhập</string>
+
+    <!-- Điều hướng -->
+    <string name="action_logout">Đăng xuất</string>
+    <string name="cd_home">Về trang chủ</string>
+</resources>
